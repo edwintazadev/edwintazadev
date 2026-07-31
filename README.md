@@ -1,13 +1,13 @@
 <h1 align="center">Hi 👋, I'm Edwin Taza Laura</h1>
 <h3 align="center">A passionate frontend developer from Peru</h3>
 
-- 🌱 I’m currently learning **cibersecurity and web programation**
+- 🌱 I’m currently learning **cibersecurity and web programation**.
 
-- 🤝 I’m looking for help with **a web site**
+- 🤝 I’m looking for help with **a web site and react**.
 
-- 📫 How to reach me **tazalauraesebastian15@gmail.com**
+- 📫 How to reach me **tazalauraesebastian15@gmail.com**.
 
-- ⚡ Fun fact **I'm very toughtful when I picture web sites**
+- ⚡ Fun fact **I'm very toughtful when I picture web sites**.
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
